@@ -1,8 +1,8 @@
 # Hi, I'm Lorena Strobel 👋
 
- **Computer Engineering** student at IFMT (Cuiabá, Brazil)  
- **Ruby on Rails** Software Development Intern at Webtech  
- Passionate about web/mobile development, embedded systems, and tech with social impact  
+ -  **Computer Engineering** student at IFMT (Cuiabá, Brazil)  
+ -  **Ruby on Rails** Software Development Intern at Webtech  
+ -  Web/mobile development, embedded systems, and tech with social impact  
 
 ---
 
@@ -28,6 +28,8 @@
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
 **Databases & Tools**
 
