@@ -1,23 +1,24 @@
-# Olá! Eu sou a Lorena Strobel Campos 👋
+# Hi, I'm Lorena Strobel 👋
 
-🎓 Estudante de **Engenharia da Computação** no IFMT (Cuiabá - MT)  
-💻 Estagiária de desenvolvimento **Ruby on Rails** na Webtech  
-🚀 Apaixonada por tecnologia, desenvolvimento web/mobile e soluções com impacto social  
-
----
-
-### 💡 Sobre mim
-
-- 🌱 Atualmente focada em desenvolvimento full stack com **Ruby on Rails** e **React**
-- 🔭 Desenvolvendo meu TCC: **Rede Ayla**, um aplicativo mobile voltado para segurança urbana de mulheres em Cuiabá
-- 💻 Ambiente de trabalho: Windows e Ubuntu Linux
-- 📫 Como falar comigo: **seu-email@exemplo.com**
+ **Computer Engineering** student at IFMT (Cuiabá, Brazil)  
+ **Ruby on Rails** Software Development Intern at Webtech  
+ Passionate about web/mobile development, embedded systems, and tech with social impact  
 
 ---
 
-### 🛠️ Tecnologias e Ferramentas
+###  About Me
 
-**Linguagens & Frameworks**
+-  Currently focused on full-stack development with **Ruby on Rails**, **React**, and **Spring Boot**
+-  Building my capstone project (TCC): **Rede Ayla**, a mobile app focused on urban safety for women in Cuiabá
+-  Daily environment: Ubuntu Linux & Windows
+-  Curious about the intersection of **computer science and astronomy**
+-  Reach me at: **lorenastrobel97@gmail.com**
+
+---
+
+###  Tech Stack
+
+**Languages & Frameworks**
 
 ![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white)
 ![Ruby on Rails](https://img.shields.io/badge/Ruby_on_Rails-CC0000?style=for-the-badge&logo=ruby-on-rails&logoColor=white)
@@ -28,30 +29,30 @@
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
-**Banco de Dados & Ambiente**
+**Databases & Tools**
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ---
 
-### 🌟 Projeto em Destaque
+### Featured Project
 
-- **Rede Ayla** — Aplicativo mobile de segurança urbana para mulheres em Cuiabá, desenvolvido com **React Native**, **Spring Boot** e **PostGIS**.
+- **Rede Ayla** — Collaborative urban safety mobile app for women in Cuiabá, built with **React Native**, **Spring Boot**, and **PostgreSQL/PostGIS**.
 
 ---
 
-### 📊 Estatísticas do GitHub
+### 📊 GitHub Stats
 
 <div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO&layout=compact&langs_count=6&theme=radical"/>
+  <img src="https://streak-stats.demolab.com?user=lorena-strobel&theme=radical" alt="GitHub Streak" />
 </div>
 
 ---
 
-### 🤝 Conecte-se comigo
+### 🤝 Connect with Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU-LINKEDIN/)
 [![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:seu-email@exemplo.com)
